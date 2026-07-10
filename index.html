@@ -8,9 +8,10 @@
 </head>
 <body>
     <header>
-        <h1>My Library App</h1>
+        <h1> 📚 My Library App</h1>
         <button id="new-book-btn"> +Add New Book</button>
     </header>   
+    <div class="container">
         <div id="library"></div>
         <dialog id="book-dialog">
             <form id="book-form" method="dialog">
@@ -31,10 +32,13 @@
                 <label for="read">Have you read this book?</label>
                 <input type="checkbox" id="read">
                 </div>
-                <button type="submit">Add to Library</button>
-                <button type="button" id="close-dialog-button">Close</button>
+                <div class="last-btn">
+                <button type="submit" class="button">Add to Library</button>
+                <button type="button" id="close-dialog-button" class="button">Close</button>
+                </div>
             </form>
         </dialog>
+    </div>
 <script src="myscript.js"></script>
 </body>
 </html>

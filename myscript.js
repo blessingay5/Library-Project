@@ -1,13 +1,15 @@
-//store all books in an array//
+//store all books in an array
 const myLibrary = [];
 
-// Book class
-function book(title, author, pages, isread) {
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this.read = isread;
+// Book constructor
+class book {
+    constructor(title, author, pages, isread) {
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.read = isread;
     }
+}
     // a function to take params, create a book then store it in the array
     //This function should take user input, create a new Book object using your constructor, and push() it into your myLibrary array.
 function addBookToLibrary(title, author, pages, isread) {
@@ -15,7 +17,7 @@ function addBookToLibrary(title, author, pages, isread) {
     myLibrary.push(newBook);
     displayLibrary();
 }   
-// Write a function that loops through your myLibrary array and displays each book on the screen.
+// Write a function that loops through myLibrary array and displays each book on the screen.
 function displayLibrary() {
     const libraryDiv = document.getElementById('library');
     libraryDiv.innerHTML = ''; // Clear previous content
@@ -91,4 +93,6 @@ bookForm.addEventListener('submit', (event) => {
 });
 // add an initial book manually so the screen isn't empty when the page loads
 addBookToLibrary('The Hobbit', 'J.R.R. Tolkien', 310, true);
+addBookToLibrary('1984', 'George Orwell', 328, false);
+addBookToLibrary('To Kill a Mockingbird', 'Harper Lee', 281, true);
 

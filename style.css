@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    min-height: 100vh;
+}   
+header {
+    text-align: center;
+    margin: 20px 0;
+}
+#new-book-btn {
+  padding: 12px;
+  background: linear-gradient(135deg, #b91c1c 0%, #ff6b6b 100%);
+  color: #ffffff;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: row; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#bookForm {
+    display: grid;
+    grid-template-rows: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+#library {
+    flex: 1 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #667eea;
+}
+.book {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  max-width: 400px; 
+}
+.button {
+  padding: 5px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.book {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.book h3 {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.book p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* Universal styles for buttons inside a book card */
+.book button {
+  width: 100%;
+  padding: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+/* Styled specifically to change colors based on what JS checks */
+.book button:first-of-type {
+  background-color: #f1f5f9;
+  color: #334155;
+}
+.book button:first-of-type:hover {
+  background-color: #e2e8f0;
+}
+.book button:last-of-type {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #fca5a5;
+  margin-top: auto; 
+}
+/*Modal Box styling */
+dialog {
+  border: none;
+  border-radius: 12px;
+  background-color: #ffffff;
+  padding: 30px;
+  width: 300px;
+  max-width: 90%;
+   /* Centers the modal perfectly on the screen automatically */
+  margin: auto; 
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/*The backdrop overlay behind the modal window */
+dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.4); /* Dark translucent slate */
+  backdrop-filter: blur(4px);              /* Blurs the background content */
+}
+
+/*Action Buttons Layout inside the form */
+.last-btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+#close-dialog-button {
+  background-color: rgb(194, 53, 53);
+  border: none;
+}
+
+    
